@@ -29,7 +29,9 @@ To achieve dynamic content, live statistics, typing animations, and custom styli
 | **GitHub Readme Stats** | Displays your total stars, commits, PRs, and top languages. | [anuraghazra/github-readme-stats](https://github.com/anuraghazra/github-readme-stats) |
 | **GitHub Readme Streak** | Shows your current and longest contribution streaks. | [jonashackt/github-readme-streak-stats](https://github.com/jonashackt/github-readme-streak-stats) |
 | **Activity Graph** | Renders an elegant line graph of your yearly contributions. | [Ashutosh00710/github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph) |
-| **GitHub Profile Counter** | Keeps track of how many users have visited your profile. | [antonkomarev/github-profile-visitor-counter](https://github.com/antonkomarev/github-profile-visitor-counter) |
+| **GitHub Profile Counter** | Keeps track of how many users have visited your profile in real time. | [antonkomarev/github-profile-visitor-counter](https://github.com/antonkomarev/github-profile-visitor-counter) |
+| **LeetCode Stats Card** | Displays live LeetCode problem counts and submission heatmap. | [JacobLinCool/LeetCode-Stats-Card](https://github.com/JacobLinCool/LeetCode-Stats-Card) |
+| **GitHub Chart Heatmap** | Renders your yearly GitHub contribution heatmap. | [rshah.org/ghchart](https://ghchart.rshah.org/) |
 
 ---
 
